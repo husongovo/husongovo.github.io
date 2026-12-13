@@ -1,0 +1,55 @@
+#title in header
+title: "husongovo"
+
+#main info
+#owner
+owner: "husong"
+email: squi1008@outlook.com
+info: "Welcome to my blog"
+#description
+desc: "A simple blog built with Hexo and the Minima theme."
+
+#menu
+menu: {}
+
+#index/main page max show posts (in number)
+max_post: 4
+
+# Colors use hex color without #
+# Theme color
+tcolor: 0FA0CE
+
+# Define path to user css
+#(could be also located outside of theme)
+# Relative to source/ directory
+usercss: ''
+
+# social profile at the footer/bottom
+footer: true
+placename: ''
+placelink: ''
+github: https://github.com/husongovo
+linkedin: ''
+twitter: ''
+instagram: ''
+stackoverflow: ''
+
+# Misc
+nanobar: /js/nanobar.min.js
+switch_light: ☀️
+switch_dark: 🌑
+
+# Picture enlargement
+picjs: /js/pic.min.js
+
+# favicon
+favicon: /images/favicon.png
+# thumbnail
+thumbnail: /images/thumbnail.jpg
+
+article:
+  thumbnail: true
+
+# DISQUS comments (sign up to Disqus to get disqus_shortname)
+disqus_enabled: false
+disqus_shortname: ''
