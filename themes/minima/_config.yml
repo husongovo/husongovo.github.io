@@ -37,7 +37,7 @@ stackoverflow: ''
 # Misc
 nanobar: /js/nanobar.min.js
 switch_light: ☀️
-switch_dark: 🌑
+switch_dark: 🌙
 
 # Picture enlargement
 picjs: /js/pic.min.js
